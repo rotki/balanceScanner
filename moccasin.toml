@@ -6,6 +6,10 @@ dot_env = ".env"
 [networks.pyevm]
 is_zksync = false
 
+[networks.contracts.balancescanner]
+deployer_script = "script/deploy.py"
+
+
 [networks.anvil]
 url = "http://127.0.0.1:8545"
 prompt_live = false
@@ -64,6 +68,17 @@ chain_id = 43114
 url = "https://binance.llamarpc.com"
 chain_id = 56
 
+[networks.monad]
+url = "https://rpc.monad.xyz"
+chain_id = 143
+
+[networks.plasma]
+url = "https://rpc.plasma.to"
+chain_id = 9745
+
+[networks.pulsechain]
+url = "https://rpc.pulsechain.com"
+chain_id = 369
 
 [networks.zksync-sepolia]
 url = "https://sepolia.era.zksync.dev"
