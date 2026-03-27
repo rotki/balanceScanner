@@ -80,6 +80,10 @@ chain_id = 9745
 url = "https://rpc.pulsechain.com"
 chain_id = 369
 
+[networks.hyper]
+url = "https://rpc.hypurrscan.io"
+chain_id = 999
+
 [networks.zksync-sepolia]
 url = "https://sepolia.era.zksync.dev"
 chain_id = 300
